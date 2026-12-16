@@ -1,0 +1,8 @@
+{
+  "name": "StickerVault",
+  "description": "Extract Anything. Create Everything. Convert images, GIFs, and videos into crisp stickers and loops.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
